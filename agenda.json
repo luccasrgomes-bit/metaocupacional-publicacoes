@@ -885,6 +885,23 @@
           "riscos psicossociais",
           "Meta Saúde Ocupacional"
         ]
+      },
+      "publicado": {
+        "media_id": "17900490402683394",
+        "em": "2026-12-04T12:36:23+00:00"
+      },
+      "youtube_publicado": {
+        "video_id": "ycJMB3hiRN8",
+        "em": "2026-12-04T12:36:23+00:00",
+        "link": "https://youtube.com/shorts/ycJMB3hiRN8"
+      },
+      "linkedin_publicado": {
+        "post": "urn:li:ugcPost:7534596747206246400",
+        "em": "2026-12-04T12:36:23+00:00"
+      },
+      "facebook_publicado": {
+        "video": "1101882619556193",
+        "em": "2026-12-04T12:36:23+00:00"
       }
     }
   ]
