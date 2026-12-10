@@ -918,6 +918,32 @@
         "media_id": "18126268925288526",
         "em": "2026-12-05T18:50:04+00:00"
       }
+    },
+    {
+      "id": "2026-12-podcast-tregua-multas",
+      "tema": "Vídeo de podcast (apresentadores realistas gerados por IA, áudio do episódio \"NR-1: a trégua das multas está acabando\" em 1,5x): abertura fria + falas 2 a 13, desenhos soltos e trilha. Capa: foto do estúdio. Aprovado pelo Luccas em 10/12/2026 (\"pode publicar\").",
+      "quando": "2026-12-10T12:43:34-03:00",
+      "aprovado": false,
+      "video": "posts/2026-12-podcast-tregua-multas/reel.mp4",
+      "capa": "posts/2026-12-podcast-tregua-multas/capa.jpg",
+      "legenda": "A multa está suspensa. A obrigação, não.\n\nA suspensão das multas da NR-1 sobre riscos psicossociais termina, pela decisão em vigor, na última semana de dezembro. O dever de identificar, avaliar e controlar esses riscos, e de registrar tudo no PGR, vale desde 26 de maio e não foi suspenso.\n\nA Meta Saúde Ocupacional ajuda a sua empresa a identificar, avaliar, orientar e comprovar.\n\nFale com a gente pelo WhatsApp (66) 99917-5512.\n\n#NR1 #riscospsicossociais #saudeocupacional",
+      "linkedin": {
+        "texto": "A multa está suspensa. A obrigação, não.\n\nA suspensão das multas da NR-1 sobre riscos psicossociais termina, pela decisão em vigor, na última semana de dezembro. O dever de identificar, avaliar e controlar esses riscos, e de registrar tudo no PGR, vale desde 26 de maio e não foi suspenso.\n\nA Meta Saúde Ocupacional ajuda a sua empresa a identificar, avaliar, orientar e comprovar.\n\nFale com a gente pelo WhatsApp (66) 99917-5512.\n\n#NR1 #riscospsicossociais #saudeocupacional",
+        "titulo": "NR-1: a trégua das multas está acabando"
+      },
+      "youtube": {
+        "titulo": "NR-1: a trégua das multas está acabando",
+        "descricao": "A multa está suspensa. A obrigação, não.\n\nA suspensão das multas da NR-1 sobre riscos psicossociais termina, pela decisão em vigor, na última semana de dezembro. O dever de identificar, avaliar e controlar esses riscos, e de registrar tudo no PGR, vale desde 26 de maio e não foi suspenso.\n\nA Meta Saúde Ocupacional ajuda a sua empresa a identificar, avaliar, orientar e comprovar.\n\nFale com a gente pelo WhatsApp (66) 99917-5512.\n\n#NR1 #riscospsicossociais #saudeocupacional",
+        "sintetico": true,
+        "tags": [
+          "NR-1",
+          "riscos psicossociais",
+          "saúde ocupacional",
+          "PGR",
+          "STF",
+          "multas NR-1"
+        ]
+      }
     }
   ]
 }

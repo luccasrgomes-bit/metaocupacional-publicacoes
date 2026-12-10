@@ -147,6 +147,8 @@ def publicar_youtube(yt, post):
                     "categoryId": "27", "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"},
         "status": {"privacyStatus": meta.get("privacidade", "public"), "selfDeclaredMadeForKids": False},
     }
+    if meta.get("sintetico"):  # 10/12/2026: vídeo com pessoas realistas geradas por IA leva a declaração do YouTube
+        corpo["status"]["containsSyntheticMedia"] = True
     video = (RAIZ / post["video"]).read_bytes()
     ini = urllib.request.Request(
         "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
