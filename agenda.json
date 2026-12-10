@@ -943,6 +943,23 @@
           "STF",
           "multas NR-1"
         ]
+      },
+      "publicado": {
+        "media_id": "17959892268295557",
+        "em": "2026-12-10T15:52:52+00:00"
+      },
+      "youtube_publicado": {
+        "video_id": "BymkZgRFXX8",
+        "em": "2026-12-10T15:52:52+00:00",
+        "link": "https://youtube.com/shorts/BymkZgRFXX8"
+      },
+      "linkedin_publicado": {
+        "post": "urn:li:ugcPost:7536820657528082432",
+        "em": "2026-12-10T15:52:52+00:00"
+      },
+      "facebook_publicado": {
+        "video": "1159939393590903",
+        "em": "2026-12-10T15:52:52+00:00"
       }
     }
   ]
