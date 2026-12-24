@@ -961,6 +961,26 @@
         "video": "1159939393590903",
         "em": "2026-12-10T15:52:52+00:00"
       }
+    },
+    {
+      "id": "2026-12-natal",
+      "tema": "Post de Natal (foto navy com pinheiros, serifa dourada; exceção festiva ao Cartaz). Aprovado pelo Luccas em 24/12/2026.",
+      "quando": "2026-12-24T19:00:00-03:00",
+      "aprovado": true,
+      "imagens": [
+        "posts/2026-12-natal/01.jpg"
+      ],
+      "legenda": "Feliz Natal! Que a luz desta data ilumine você, a sua equipe e a sua família. Obrigado por confiar na Meta em 2026: foi um ano de muito trabalho lado a lado com a sua empresa. Que venham dias de descanso e união.\n\nMeta Saúde Ocupacional"
+    },
+    {
+      "id": "2026-12-ano-novo",
+      "tema": "Post de Ano Novo 2027 (foto navy com confete dourado, serifa dourada; exceção festiva ao Cartaz). Aprovado pelo Luccas em 24/12/2026.",
+      "quando": "2026-12-31T16:00:00-03:00",
+      "aprovado": true,
+      "imagens": [
+        "posts/2026-12-ano-novo/01.jpg"
+      ],
+      "legenda": "Feliz 2027! Obrigado por ter escolhido a Meta para cuidar de como o trabalho é organizado na sua empresa. No novo ano, seguimos com você em cada etapa: identificar, avaliar, orientar e comprovar. Que 2027 traga bons resultados para você e para toda a sua equipe.\n\nMeta Saúde Ocupacional"
     }
   ]
 }
