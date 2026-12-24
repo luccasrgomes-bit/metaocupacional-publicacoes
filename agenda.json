@@ -964,8 +964,8 @@
     },
     {
       "id": "2026-12-natal",
-      "tema": "Post de Natal (foto navy com pinheiros, serifa dourada; exceção festiva ao Cartaz). Aprovado pelo Luccas em 24/12/2026.",
-      "quando": "2026-12-24T19:00:00-03:00",
+      "tema": "Post de Natal (foto navy com pinheiros, serifa dourada; exceção festiva ao Cartaz). Aprovado pelo Luccas em 24/12/2026. Antecipado para já pelo Luccas (\"pode publicar tudo agora de Natal\").",
+      "quando": "2026-12-24T11:52:03-03:00",
       "aprovado": true,
       "imagens": [
         "posts/2026-12-natal/01.jpg"
@@ -981,6 +981,28 @@
         "posts/2026-12-ano-novo/01.jpg"
       ],
       "legenda": "Feliz 2027! Obrigado por ter escolhido a Meta para cuidar de como o trabalho é organizado na sua empresa. No novo ano, seguimos com você em cada etapa: identificar, avaliar, orientar e comprovar. Que 2027 traga bons resultados para você e para toda a sua equipe.\n\nMeta Saúde Ocupacional"
+    },
+    {
+      "id": "2026-12-story-natal",
+      "tema": "Story de Natal (mesmo visual do post). Aprovado pelo Luccas em 24/12/2026.",
+      "quando": "2026-12-24T11:52:03-03:00",
+      "aprovado": true,
+      "stories": true,
+      "imagens": [
+        "posts/2026-12-story-natal/story-01.jpg"
+      ],
+      "legenda": ""
+    },
+    {
+      "id": "2026-12-story-ano-novo",
+      "tema": "Story de Ano Novo 2027. Arte pronta; falta o ok do Luccas para publicar.",
+      "quando": "2026-12-31T16:00:00-03:00",
+      "aprovado": false,
+      "stories": true,
+      "imagens": [
+        "posts/2026-12-story-ano-novo/story-01.jpg"
+      ],
+      "legenda": ""
     }
   ]
 }
